@@ -1,6 +1,9 @@
 # Clean Break MCP toolkit
 
-EECE 503P/798S, Assignment C5 (Agent Tools)
+An MCP server (FastMCP) with a data tool, an action tool and an orchestration tool for pricing and booking
+jobs, and a terminal agent built on the OpenAI Agents SDK that talks to it over stdio, running on Gemini.
+
+EECE 503P/798S (AUB), Assignment C5 (Agent Tools), October 2026
 
 Demo video: https://youtu.be/mfit_MxLx4Y
 
