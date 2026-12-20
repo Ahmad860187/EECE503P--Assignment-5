@@ -1,7 +1,7 @@
 # Clean Break MCP toolkit
 
-An MCP server (FastMCP) with a data tool, an action tool and an orchestration tool for pricing and booking
-jobs, and a terminal agent built on the OpenAI Agents SDK that talks to it over stdio, running on Gemini.
+An MCP server with three tools (quote, book, plan) for a small moving company, and a terminal agent that uses
+them. Built with FastMCP and the OpenAI Agents SDK, running on Gemini.
 
 EECE 503P/798S (AUB), Assignment C5 (Agent Tools), October 2026
 
