@@ -40,7 +40,7 @@ When something is wrong, the tools give a clear error instead of failing silentl
 
 ## Setup
 
-I used Python 3.13 (3.11 or newer should work).
+I used Python 3.13. It needs 3.12 or newer: on 3.11, pydantic rejects the `typing.TypedDict` used in `server.py`.
 
 ```
 python -m venv .venv
