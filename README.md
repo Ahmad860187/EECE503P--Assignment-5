@@ -1,6 +1,9 @@
 # Clean Break MCP toolkit
 
-EECE 503P/798S, Assignment C5 (Agent Tools)
+An MCP server with three tools (quote, book, plan) for a small moving company, and a terminal agent that uses
+them. Built with FastMCP and the OpenAI Agents SDK, running on Gemini.
+
+EECE 503P/798S (AUB), Assignment C5 (Agent Tools), October 2026
 
 Demo video: https://youtu.be/mfit_MxLx4Y
 
@@ -37,7 +40,7 @@ When something is wrong, the tools give a clear error instead of failing silentl
 
 ## Setup
 
-I used Python 3.13 (3.11 or newer should work).
+I used Python 3.13. It needs 3.12 or newer: on 3.11, pydantic rejects the `typing.TypedDict` used in `server.py`.
 
 ```
 python -m venv .venv
