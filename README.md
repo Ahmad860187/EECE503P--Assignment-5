@@ -3,13 +3,11 @@
 An MCP server with three tools (quote, book, plan) for a small moving company, and a terminal agent that uses
 them. Built with FastMCP and the OpenAI Agents SDK, running on Gemini.
 
-EECE 503P/798S (AUB), Assignment C5 (Agent Tools), October 2026
-
 Demo video: https://youtu.be/mfit_MxLx4Y
 
-Clean Break is the small Beirut moving company I used in the last two assignments. It handles the practical
+Clean Break is the small Beirut moving company from my [chat assistant](https://github.com/Ahmad860187/clean-break-chat-assistant) and [ReAct agent](https://github.com/Ahmad860187/clean-break-react-agent). It handles the practical
 side of a breakup: moving out, swapping belongings with the ex, storing the sentimental stuff and cleaning the
-flat after. For this assignment I turned the pricing and booking part into an MCP server with three tools, and
+flat after. Here I turned the pricing and booking part into an MCP server with three tools, and
 connected it to an agent built with the OpenAI Agents SDK.
 
 ## The three tools

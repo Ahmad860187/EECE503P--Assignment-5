@@ -3,7 +3,7 @@
 I drew the line between the tools by asking one question about each one: does it only read, does it change
 something, or does it connect the other two? get_quote only reads the price list, so the agent can call it as many
 times as it wants without any risk. create_booking_request is the only tool that writes anything. plan_clean_break
-has no rules of its own, it just calls the other two in order and stops if one of them fails. In Assignment 4 the
+has no rules of its own, it just calls the other two in order and stops if one of them fails. In the ReAct agent the
 price and the date were two separate tools, but here I put the date check inside get_quote, because the price
 depends on the date (less than 48 hours is Express) and splitting them would mean two calls for one answer. The
 part I'm least happy with is the option argument. It means home size for most services, storage length for the
